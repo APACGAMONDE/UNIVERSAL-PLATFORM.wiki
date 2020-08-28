@@ -1,0 +1,2 @@
+PLATEFORMACGA;
+APACGAMONDE, All Rights Reserved
